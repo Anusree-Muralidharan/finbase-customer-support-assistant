@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can a customer check the status of a UPI refund?",
+    "category": "Payments"
+  },
+  {
+    "question": "What documents are required for KYC verification?",
+    "category": "KYC"
+  },
+  {
+    "question": "What are the eligibility criteria for a personal loan?",
+    "category": "Personal Loans"
+  },
+  {
+    "question": "What are the benefits of a fixed deposit?",
+    "category": "Fixed Deposits"
+  },
+  {
+    "question": "What should a customer do if their credit card is lost?",
+    "category": "Credit Cards"
+  },
+  {
+    "question": "How can a customer update their savings account details?",
+    "category": "Savings Accounts"
+  },
+  {
+    "question": "What is the process for reporting suspicious banking activity?",
+    "category": "Security"
+  },
+  {
+    "question": "Can a customer get a refund for a failed UPI transaction?",
+    "category": "Payments"
+  },
+  {
+    "question": "What is the interest rate on a personal loan?",
+    "category": "Personal Loans"
+  },
+  {
+    "question": "What is the procedure for closing a fixed deposit?",
+    "category": "Fixed Deposits"
+  }
+]
