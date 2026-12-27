@@ -16,7 +16,7 @@ if not API_KEY:
 
 client = genai.Client(api_key=API_KEY)
 
-model="gemini-3.5-flash-lite"
+MODEL_NAME ="gemini-3.5-flash-lite"
 
 
 SYSTEM_PROMPT = """
