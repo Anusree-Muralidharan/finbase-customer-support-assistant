@@ -1,3 +1,4 @@
+
 [
   {
     "question": "How can a customer check the status of a UPI refund?",
@@ -38,5 +39,13 @@
   {
     "question": "What is the procedure for closing a fixed deposit?",
     "category": "Fixed Deposits"
+  },
+  {
+    "question": "What is the current weather in Thrissur?",
+    "category": "Out of Scope"
+  },
+  {
+    "question": "Who won the latest cricket World Cup?",
+    "category": "Out of Scope"
   }
 ]
