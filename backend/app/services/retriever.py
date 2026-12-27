@@ -22,7 +22,7 @@ if not API_KEY:
 # Gemini configuration
 MODEL_NAME = "gemini-embedding-001"
 COLLECTION_NAME = "finbase_knowledge"
-TOP_K = 4
+TOP_K = 6
 
 client = genai.Client(api_key=API_KEY)
 
@@ -84,7 +84,7 @@ def retrieve_documents(question, top_k=TOP_K):
 
 if __name__ == "__main__":
 
-    question = "How can a customer check the status of a UPI refund?"
+    question = "What are the benefits of a fixed deposit?"
 
     print("\nCustomer question:", question)
     print("\nSearching relevant documents...\n")
