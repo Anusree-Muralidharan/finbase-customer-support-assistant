@@ -22,7 +22,7 @@ if not API_KEY:
 # Gemini configuration
 MODEL_NAME = "gemini-embedding-001"
 COLLECTION_NAME = "finbase_knowledge"
-TOP_K = 6
+TOP_K = 4
 
 client = genai.Client(api_key=API_KEY)
 
