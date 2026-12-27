@@ -234,6 +234,11 @@ The knowledge base contains six financial PDF documents covering:
 - Add conversation memory and response streaming.
 - Expand automated testing and monitoring.
 
+## Project Demonstration Video
+
+[Watch the FinBase Project Demo](https://drive.google.com/file/d/1Z-5jizHAbAAOuQuOeWyzThlQ9zgdLUOt/view?usp=sharing)
+
 ## Author
 
 Developed as a Python Full Stack Developer assignment.
+
