@@ -6,10 +6,10 @@ const API_URL =
   import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api/chat";
 
 const suggestions = [
-  "How can I check my UPI refund status?",
+  "What happens when a UPI payment fails after the amount is debited?",
   "What documents are required for KYC?",
-  "How can I apply for a personal loan?",
-  "What are the benefits of a fixed deposit?"
+  "What are the eligibility criteria for a personal loan?",
+  "What is the minimum credit score required to qualify for a personal loan?"
 ];
 
 function App() {
