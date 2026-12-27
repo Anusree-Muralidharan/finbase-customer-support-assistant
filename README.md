@@ -4,7 +4,14 @@
 
 FinBase is an AI-powered financial customer support assistant built using Retrieval-Augmented Generation (RAG). It helps customers find information about banking and financial services by retrieving relevant content from a financial knowledge base before generating an answer.
 
-The system is designed to provide answers grounded in the available documents and display the sources used.
+The system is designed to provide answers grounded in the available documents, with source references showing the document name and page number.
+
+## Live Demo
+
+- **Frontend:** https://finbase-customer-support-assistant-eight.vercel.app
+- **Backend API:** https://finbase-customer-support-assistant-7dpa.onrender.com
+- **API Documentation:** https://finbase-customer-support-assistant-7dpa.onrender.com/docs
+- **GitHub Repository:** https://github.com/Anusree-Muralidharan/finbase-customer-support-assistant
 
 ## Features
 
@@ -13,9 +20,10 @@ The system is designed to provide answers grounded in the available documents an
 - Embedding generation using Google's Gemini Embedding API.
 - Vector storage and similarity search using ChromaDB.
 - Context-based answer generation using Gemini.
-- Source references showing the document and page number.
+- Source references showing document names and page numbers.
 - React-based chat interface.
 - FastAPI backend.
+- Responses grounded in retrieved knowledge, with fallback messages when information is unavailable.
 
 ## Technologies Used
 
@@ -103,8 +111,8 @@ finbase-customer-support-assistant/
 ├── vector_store/
 ├── frontend/
 ├── tests/
-├── .env
 ├── .gitignore
+├── README.md
 └── requirements.txt
 ```
 
@@ -113,11 +121,13 @@ finbase-customer-support-assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Anusree-Muralidharan/finbase-customer-support-assistant.git
 cd finbase-customer-support-assistant
 ```
 
 ### 2. Create and activate a virtual environment
+
+Python 3.12 is recommended.
 
 ```bash
 python -m venv .venv
@@ -181,7 +191,7 @@ Example request:
 }
 ```
 
-The API returns an answer and source references.
+The API returns a generated answer and source references.
 
 ## Evaluation
 
@@ -194,6 +204,8 @@ Run the evaluation from the project root:
 ```bash
 python backend/evaluation/evaluate.py
 ```
+
+The current evaluation focuses on retrieval results and source relevance. Precision@K, Recall@K, MRR and automated groundedness evaluation are planned improvements.
 
 ## Knowledge Base
 
@@ -209,9 +221,10 @@ The knowledge base contains six financial PDF documents covering:
 ## Current Implementation Notes
 
 - Document embeddings use `gemini-embedding-001` with 768 dimensions.
-- Retrieved context is passed to `gemini-2.5-flash` for answer generation.
-- ChromaDB stores document vectors and metadata.
-- The current generated embedding file contains 900 of the 908 document chunks. The remaining chunks can be added by resuming embedding generation when API quota is available.
+- Answer generation uses `gemini-3.5-flash-lite`.
+- ChromaDB stores document vectors and associated metadata.
+- The embedding generation process has saved 900 of the 908 document chunks. The remaining 8 chunks can be added by resuming the embedding process when API quota becomes available.
+- Gemini API free-tier rate limits may temporarily affect embedding generation and chatbot requests.
 
 ## Future Improvements
 
